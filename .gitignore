@@ -1,0 +1,44 @@
+# =========================
+# Archivos de entorno
+# =========================
+.env
+
+# =========================
+# Salidas generadas
+# =========================
+datos_limpios/
+kml_output/
+drift/
+*.html
+
+# =========================
+# Python / Entorno virtual
+# =========================
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# =========================
+# IDEs y editores
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# =========================
+# Sistema y temporales
+# =========================
+.DS_Store
+Thumbs.db
+.DS_Store
+*.zip
+*.docx
+*.pdf
+
+
